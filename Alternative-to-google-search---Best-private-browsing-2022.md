@@ -15,3 +15,5 @@ To make searching simple, Privacia can be set as your default search engine on l
 Finally, Privacia offers a very useful [private browsing](https://www.privacia.org/) feature called “Anonymous View.” With this proxy feature, users can view images, videos, news, and entire websites with no tracking or trace. Every time you search on Privacia, an “Anonymous View” link will appear next to your search results, by clicking this link they will hide your IP address and user agent to other sites.
 
 https://www.privacia.org/
+![privacia private browsing](https://www.privacia.org/)
+
