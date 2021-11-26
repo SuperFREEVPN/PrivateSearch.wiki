@@ -10,10 +10,12 @@ The experience is very straight-forward and their search results are consistentl
 
 Privacia does exceptionally well in the area of user privacy. It does not track, log any user data or share information with third parties. Their headquarter office and main servers are based in the Netherlands, meaning all global users are protected by Dutch and EU privacy laws which are some of the most stringent in the world. Additionally, Privacia has passed independent (EuroPrise organization) audits of their privacy and data-handling practices.
 
+
+
 To make searching simple, Privacia can be set as your default search engine on leading browsers or can be installed as an extension add-on. They offer multiple ways to personalize your settings to make it your own and search the way you want. They also have a very responsive and helpful international support team that patiently assists users with easy to complex issues.
 
 Finally, Privacia offers a very useful [private browsing](https://www.privacia.org/) feature called “Anonymous View.” With this proxy feature, users can view images, videos, news, and entire websites with no tracking or trace. Every time you search on Privacia, an “Anonymous View” link will appear next to your search results, by clicking this link they will hide your IP address and user agent to other sites.
 
 https://www.privacia.org/
-![privacia private browsing](https://www.privacia.org/)
+![privacia](https://www.privacia.org/site/uploads/2021/Nov/23/privasia%20logo%20(12).svg)
 
